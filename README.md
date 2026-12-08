@@ -1,2 +1,2 @@
 # Javascript
-learning ja
+learning js
